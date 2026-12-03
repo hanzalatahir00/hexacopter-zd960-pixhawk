@@ -1,6 +1,6 @@
 # Hexacopter: ZD960 Carbon Frame, Pixhawk 6C PRO
 
-A heavy-lift hexacopter built on a 960 mm full-carbon frame with a Pixhawk 6C PRO flight controller running **ArduPilot (ArduCopter)**. I built it solo:
+Freelance contract build for a client. A heavy-lift hexacopter built on a 960 mm full-carbon frame with a Pixhawk 6C PRO flight controller running **ArduPilot (ArduCopter)**. I built it solo:
 - assembled and wired it,
 - flashed and configured the firmware in Mission Planner,
 - tuned it for altitude-hold, GPS-hold, Loiter and waypoint flight,
@@ -13,7 +13,7 @@ A heavy-lift hexacopter built on a 960 mm full-carbon frame with a Pixhawk 6C PR
 
 Full flight clip: [`docs/video/hexacopter_flight.mp4`](docs/video/hexacopter_flight.mp4)
 
-## My work (solo build)
+## My work (solo build, delivered to the client)
 
 - **Assembly:** built the ZD960 carbon fibre frame (arms, centre plates, landing gear) and mounted the electronics.
 - **Wiring:** soldered every power and signal connection: ESCs to the power distribution, the PM02 power module, and the motor leads.
